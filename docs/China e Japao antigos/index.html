@@ -27,7 +27,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,svg:focus-visible{out
 button,a,summary{-webkit-tap-highlight-color:transparent}
 .skip{position:absolute;top:-80px;z-index:50;background:var(--paper);padding:10px}
 .skip:focus{top:0}
-.normaljs,.mapinline{display:none}
+.normaljs{display:none}
 .mast{position:sticky;top:0;z-index:20;background:var(--paper);height:var(--top)}
 .bar,footer{width:min(1450px,calc(100% - 7vw));margin:auto;display:flex;align-items:center;justify-content:space-between;height:100%}
 .brand{font:400 26px/1 var(--title);letter-spacing:.002em;white-space:nowrap}
@@ -59,7 +59,7 @@ abbr{font-size:.8em;letter-spacing:.04em}
 .layout{width:min(92%,1320px);margin:0 auto;display:grid;grid-template-columns:minmax(161px,1fr) minmax(0,var(--column)) minmax(180px,1fr);column-gap:clamp(32px,4.1vw,86px);align-items:start;padding:clamp(50px,5.3vw,89px) 0 96px}
 .side{position:sticky;top:calc(var(--top) + 45px);padding:4px 0}
 .left{width:100%;max-width:219px}
-.right{justify-self:end;max-width:232px}
+
 .side .rubric{font-size:11px;letter-spacing:.14em;color:var(--muted)}
 .contents{margin-top:17px}
 .contents a{display:grid;grid-template-columns:25px 1fr;align-items:baseline;gap:4px;font:400 14px/1.43 var(--sans);color:var(--muted);padding:8px 0}
@@ -153,25 +153,25 @@ html:has(dialog[open]){overflow:hidden}
 .maplabel{font-family:var(--sans);font-weight:550;paint-order:stroke;stroke:#f1edd8;stroke-linejoin:round;fill:#202e24;stroke-width:4px}
 .rivername{font:italic 19px var(--story);fill:#20546b;paint-order:stroke;stroke:#e1dfbf;stroke-width:3px;stroke-linejoin:round}
 .hillname{font:600 13px var(--sans);letter-spacing:2.3px;fill:#293f31;paint-order:stroke;stroke:#e6dca6ad;stroke-width:2.8px}
-@media(max-width:1130px){.layout{grid-template-columns:175px minmax(0,680px);max-width:930px;justify-content:space-between}.right{display:none}.mapinline{display:block;margin:55px 0 35px}.mapinline .mini{margin:0}.mapinline .smallmap{width:100%;height:auto}.mapinline .enlarge{border-bottom:1px solid var(--line);padding:2px 0 11px;margin-bottom:0}.mapinline .caption{padding:0;text-transform:none;letter-spacing:0;font-size:12px}.mapinline .enlarge b{font-weight:500}.mapinline .arrow{margin-left:5px}.hero{min-height:480px}.bill{width:86%}.movement+.movement{margin-top:65px}}
-@media(max-width:895px){.left{display:none}.layout{display:block;width:min(86%,675px)}.hero{min-height:455px}.bill{padding-block:62px}.bar,footer{width:91%}.actions{gap:16px}.right{display:none}.movement h2{font-size:49px}.bill p{max-width:336px}.veil{background:linear-gradient(90deg,#101911ac 0%,#10191132 70%),linear-gradient(0deg,#0d150c86,transparent 65%)}}
-@media(max-width:700px){:root{--top:55px;--body:20px}.actions{gap:11px}.tool span{display:none}.tool{min-width:30px;min-height:40px}.tool svg{width:19px}.brand{font-size:23px}.bar{width:calc(100% - 34px)}.layout,footer{width:calc(100% - 48px)}.layout{padding-top:45px;padding-bottom:70px}.movement p{line-height:1.62}.hero{min-height:435px}.bill{width:calc(100% - 50px);padding:61px 0 49px}.bill .rubric{font-size:10.5px}.bill h1{font-size:clamp(63px,12.6vw,85px);margin:24px 0 21px}.bill p{font-size:15px;max-width:270px;line-height:1.5}.begin{font-size:11px;margin-top:30px}.dawn{object-position:87% 52%}.movement h2,.notes h2{font-size:43px;margin:9px 0 24px}.movement+.movement{margin-top:52px}.notes .rubric{font-size:10px}.ender{padding:54px 0 70px}.mapinline{margin-top:34px}.mapinline .smallmap{aspect-ratio:1.32;object-fit:cover}.pitchgrid{font-size:13px;gap:6px}.pitchgrid button:before{margin-right:5px;border-left-width:6px}.pitchbox{padding:19px 15px}.pitchbox p,.notes details p{font-size:calc(15px*var(--scale))}.pitchbox p.fine,.pitchbox .status{font-size:calc(13px*var(--scale))}.pitchbox h3{font-size:32px}.mapbar{padding:17px 13px 10px 18px}.mapfoot{padding:13px 16px}.mapfoot p{font-size:16px}.maphelp{display:none}.presets{gap:5px;margin:3px 12px 14px;justify-content:space-between}.presets button{padding:4px 7px;font-size:13px;flex:1}.mapbar h2{font-size:30px}.zooms{bottom:8px;right:8px}.zooms button{width:37px;height:37px}.field{height:55vh;height:55dvh}.pop{padding:20px 24px}footer a:first-child{font-size:21px}footer a:last-child{font-size:12px;text-align:right}}
-@media(max-width:520px){.hero{min-height:495px;align-items:end}.dawn{object-position:92% center}.hero .veil{background:linear-gradient(0deg,#0f1914e8 0%,#16221c63 46%,transparent 85%),linear-gradient(90deg,#0d160e72,transparent 88%)}.bill{padding:72px 0 38px}.bill h1{font-size:clamp(54px,14vw,71px);margin:20px 0 24px}.bill p{max-width:229px}.bill p span{display:none}.bill p span:after{content:""}.begin{margin-top:22px}.bill p em{display:block;font-style:normal}.mapinline .caption{font-size:11px}.brand{font-size:21px}.actions{gap:7px}}
+@media(max-width:1130px){.layout{grid-template-columns:175px minmax(0,680px);max-width:930px;justify-content:space-between}.hero{min-height:480px}.bill{width:86%}.movement+.movement{margin-top:65px}}
+@media(max-width:895px){.left{display:none}.layout{display:block;width:min(86%,675px)}.hero{min-height:455px}.bill{padding-block:62px}.bar,footer{width:91%}.actions{gap:16px}.movement h2{font-size:49px}.bill p{max-width:336px}.veil{background:linear-gradient(90deg,#101911ac 0%,#10191132 70%),linear-gradient(0deg,#0d150c86,transparent 65%)}}
+@media(max-width:700px){:root{--top:55px;--body:20px}.actions{gap:11px}.tool span{display:none}.tool{min-width:30px;min-height:40px}.tool svg{width:19px}.brand{font-size:23px}.bar{width:calc(100% - 34px)}.layout,footer{width:calc(100% - 48px)}.layout{padding-top:45px;padding-bottom:70px}.movement p{line-height:1.62}.hero{min-height:435px}.bill{width:calc(100% - 50px);padding:61px 0 49px}.bill .rubric{font-size:10.5px}.bill h1{font-size:clamp(63px,12.6vw,85px);margin:24px 0 21px}.bill p{font-size:15px;max-width:270px;line-height:1.5}.begin{font-size:11px;margin-top:30px}.dawn{object-position:87% 52%}.movement h2,.notes h2{font-size:43px;margin:9px 0 24px}.movement+.movement{margin-top:52px}.notes .rubric{font-size:10px}.ender{padding:54px 0 70px}.pitchgrid{font-size:13px;gap:6px}.pitchgrid button:before{margin-right:5px;border-left-width:6px}.pitchbox{padding:19px 15px}.pitchbox p,.notes details p{font-size:calc(15px*var(--scale))}.pitchbox p.fine,.pitchbox .status{font-size:calc(13px*var(--scale))}.pitchbox h3{font-size:32px}.mapbar{padding:17px 13px 10px 18px}.mapfoot{padding:13px 16px}.mapfoot p{font-size:16px}.maphelp{display:none}.presets{gap:5px;margin:3px 12px 14px;justify-content:space-between}.presets button{padding:4px 7px;font-size:13px;flex:1}.mapbar h2{font-size:30px}.zooms{bottom:8px;right:8px}.zooms button{width:37px;height:37px}.field{height:55vh;height:55dvh}.pop{padding:20px 24px}footer a:first-child{font-size:21px}footer a:last-child{font-size:12px;text-align:right}}
+@media(max-width:520px){.hero{min-height:495px;align-items:end}.dawn{object-position:92% center}.hero .veil{background:linear-gradient(0deg,#0f1914e8 0%,#16221c63 46%,transparent 85%),linear-gradient(90deg,#0d160e72,transparent 88%)}.bill{padding:72px 0 38px}.bill h1{font-size:clamp(54px,14vw,71px);margin:20px 0 24px}.bill p{max-width:229px}.bill p span{display:none}.bill p span:after{content:""}.begin{margin-top:22px}.bill p em{display:block;font-style:normal}.brand{font-size:21px}.actions{gap:7px}}
 @media(max-width:376px){.dawn{object-position:88% center}}@media(max-width:390px){.brand{font-size:19px}.actions{gap:3px}.layout,footer{width:calc(100% - 38px)}.bar{width:calc(100% - 26px)}.movement h2{font-size:40px}.presets button{padding-inline:5px;font-size:12px}.pitchgrid{font-size:12px}.pitchgrid button:before{margin-right:4px}.pitchbox{padding-inline:12px}.pop{padding:16px 20px}}
 @media(max-height:540px){.side{position:static}#atlas[open]{display:grid;grid-template-columns:1fr 198px;grid-template-rows:auto 1fr auto}.field{height:85vh;height:85dvh;grid-area:1/1/4/2}.presets{flex-wrap:wrap;gap:3px;margin:4px 11px}.presets button{padding:4px 6px;min-height:32px;flex:1;font-size:13px}.mapbar{padding:10px 8px 3px 13px}.mapbar h2{font-size:21px}.mapbar .rubric,.mapfoot div{display:none}.mapfoot p{font-size:15px}.mapfoot{padding:8px 12px}.zooms{right:8px;bottom:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 html:not(.js) .left{display:block;position:static;max-width:100%}
 html:not(.js) .layout{display:flex;flex-direction:column;max-width:695px;gap:40px}
 html:not(.js) .center{width:100%}
-html:not(.js) .right,html:not(.js) .enlarge{display:none}html:not(.js) .mapinline{display:block}html:not(.js) .pitchbox p:first-of-type{display:none}html:not(.js) .actions .mapButton{display:none}
+html:not(.js) .pitchbox p:first-of-type{display:none}
 @page{size:A4;margin:22mm 20mm}
 @media print{
  :root,:root[data-theme=light]{color-scheme:light;--paper:white;--inner:white;--ink:#161d18;--line:#bbb;--accent:#794629;--muted:#354339;--scale:1!important;--body:12pt}
  *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
- .mast,.side,footer,dialog,.skip,.begin,.enlarge,#allNotes,.mapinline .enlarge{display:none!important}
+ .mast,.side,footer,dialog,.skip,.begin,.enlarge,#allNotes{display:none!important}
  .hero{min-height:0;height:77mm;break-inside:avoid}.bill{padding:0;width:88%}.bill h1{font-size:49pt;margin:11px 0}.bill p{font-size:11pt}.bill .rubric{font-size:9pt}
  .layout{display:block;width:100%;padding:11mm 0 0;max-width:none}.movement h2,.notes h2{font-size:30pt;margin:6pt 0 12pt;break-after:avoid}.num,.rubric,summary{break-after:avoid}.movement p{line-height:1.46}.movement p+p{margin-top:9pt}.movement+.movement{margin-top:26pt}
- .mapinline{display:block!important;width:85%;margin:20pt auto;break-inside:avoid}.mapinline .smallmap{width:100%;aspect-ratio:auto}.mapinline:after{content:"A planície do Huai  ·  Traçado atual dos rios  ·  Norte para cima";display:block;font:10pt var(--sans);margin-top:6pt}
+ 
  .ender{padding:26pt 0}.notes{break-before:page}.notes details p,.pitchbox p,.notes .fine,.pitchbox .status{font-size:10pt;line-height:1.5;padding:0 0 8pt}.pitchbox{padding:14pt;break-inside:avoid}.pitchgrid button:before,summary:after{display:none}.notes details p:last-child{padding-bottom:10pt}.notes summary{padding:12pt 0;font-size:15pt}.notes .foreword{font-size:13pt}.pitchbox p:first-of-type{display:none}details::details-content{display:block!important;content-visibility:visible}
 }@page {
  size:A4;
@@ -190,8 +190,8 @@ html:not(.js) .right,html:not(.js) .enlarge{display:none}html:not(.js) .mapinlin
  .movement .num{font-size:10pt}
  .movement+.movement{margin-top:25pt}
  .movement h2{margin-top:5pt;margin-bottom:11pt;font-size:28pt}
- .mapinline{width:85%;margin:16pt auto;}
- .mapinline:after{font-size:9.5pt}
+ 
+ 
  .pitchbox{margin:19pt 0 20pt;padding:12pt 15pt;background:#f8f6ef;border-radius:0}
  .pitchbox .rubric{font-size:8pt}
  .pitchbox h3{font-size:22pt;margin:6pt 0}
@@ -211,7 +211,7 @@ html:not(.js) .right,html:not(.js) .enlarge{display:none}html:not(.js) .mapinlin
  .notes details p.fine{font-size:9.5pt}
  .pitchbox p:first-of-type{display:none}
  .pitchbox button{background:transparent;border-radius:0}
-}@media print{.movement#grave,.movement#sound{break-before:page;margin-top:0}}
+}@media print{.movement#sound{break-before:page;margin-top:0}}
 
 @media(max-width:355px){.brand{font-size:17px}.actions{gap:1px}.tool{min-width:28px}.presets button{padding-inline:3px;font-size:11.5px}.pitchgrid{font-size:11.5px;gap:3px}.pitchgrid button{padding-inline:2px}}
 @media print{.movement p{line-height:1.455}.notes details p{line-height:1.45}}@media screen and (max-width:520px){
@@ -225,6 +225,115 @@ html:not(.js) .right,html:not(.js) .enlarge{display:none}html:not(.js) .mapinlin
 @media screen and (min-width:521px) and (max-width:700px){.hero .dawn{object-position:77% 52%}}
 
 
+/* A capa termina antes da narrativa. Os acervos abrem fora da coluna. */
+@media screen{
+  html{scrollbar-gutter:stable}
+  .anexo{display:none}
+  html:not(.js) .anexo:target{display:block;margin:3rem auto 1rem;width:min(90%,700px)}
+  html:not(.js) .actions .mapButton{display:flex}
+  html:not(.js) .apenasCapa{display:none}
+  .anexo img{display:block;max-width:100%;height:auto}
+  .anexo figure{margin:2rem 0}
+  .anexo figcaption{display:grid;gap:.4rem;margin:1rem 0}
+  .anexo p{line-height:1.6}
+  .anexo h2{font:400 38px/1.1 var(--title)}
+}
+@media screen and (max-width:750px){
+ .bar{width:calc(100% - 28px)}.actions{gap:5px}.tool{min-width:36px}.tool span{display:none}
+}
+@media screen and (max-width:410px){
+ .brand{font-size:19px}.tool{min-width:32px}.actions{gap:2px}
+}
+@media screen and (max-width:357px){
+ .brand{font-size:17px}.actions{gap:0}.tool{min-width:31px}.bar{width:calc(100% - 18px)}
+}
+@media screen and (max-width:317px){.brand span{display:none}.tool{min-width:28px}}
+#galeria{width:min(1000px,96vw);max-height:94vh;max-height:94dvh;overflow:auto}
+#galeria[open]{display:flex;flex-direction:column}
+#galeria .mapbar{padding-bottom:16px}
+#galeria h2{letter-spacing:-.01em;text-wrap:balance}
+#galeria .rubric{display:flex;align-items:center;gap:6px}
+#galeria .presets{display:flex;flex-wrap:wrap;gap:7px}
+#galeria .presets button{font-size:13px;flex:0 0 auto;min-width:0}
+#galeria.unica .presets,#galeria.unica .folhear{display:none}
+#miolo{display:flex;overflow:auto;overscroll-behavior:contain;background:#e9e5d9;min-height:115px;position:relative;height:min(53vh,525px);height:min(53dvh,525px)}
+#miolo[data-peca="capa"]{background:#131915;height:min(51vh,445px);height:min(51dvh,445px)}
+#miolo img{flex:none;margin:auto;display:block;object-fit:contain;cursor:zoom-in;mix-blend-mode:multiply;max-width:none}
+#miolo[data-peca="capa"] img{mix-blend-mode:normal}
+#miolo.perto img{cursor:zoom-out}
+#miolo.perto{height:min(53dvh,525px)!important}
+@media(max-height:530px) and (min-width:535px){#miolo.perto{height:89dvh!important}}
+#miolo:focus-visible{outline-offset:-4px}
+.ficha{display:grid;grid-template-columns:1fr auto auto;gap:24px;align-items:center;padding:17px 25px 20px}
+.unica .ficha{grid-template-columns:1fr auto}
+.ficha p{font:400 calc(18px * var(--scale))/1.42 var(--story);margin:0;text-wrap:pretty}
+.folhear{display:flex;align-items:center;gap:7px}
+#posicaoFoto{font:500 13px/1.3 var(--sans);font-variant-numeric:tabular-nums;color:var(--muted);min-width:43px;text-align:center}
+.ficha button{min-height:38px;min-width:38px;border:1px solid var(--line);border-radius:3px;font:500 14px/1 var(--sans)}
+.ficha button:hover{background:var(--inner);color:var(--accent)}
+.folhear button{font-size:19px}
+#ampliarFoto{padding:0 13px}
+@media(max-width:650px){
+ #galeria .mapbar{padding:16px 13px 12px 17px}
+ #galeria h2{font-size:29px}
+ #galeria .presets{margin:0 14px 12px;gap:4px}
+ #galeria .presets button{flex:1 0 auto;padding:6px 5px;font-size:12px;min-height:34px}
+ .ficha,.unica .ficha{padding:14px 17px 16px;grid-template-columns:auto 1fr;gap:14px}
+ .ficha p{font-size:calc(17px * var(--scale));grid-column:1/-1}
+ .ficha .folhear{justify-self:end}
+ #miolo{height:min(46dvh,72vw,390px)}#miolo[data-peca="capa"]{height:min(41dvh,48vw,300px)}
+}
+@media(max-width:378px){#galeria .presets button{font-size:11.5px;padding:3px}.ficha{gap:10px}#galeria h2{font-size:25px}}
+@media(max-height:530px) and (min-width:535px){
+ #galeria[open]{display:grid;grid-template-columns:minmax(0,1fr) 228px;grid-template-rows:auto auto 1fr}
+ #galeria .mapbar{padding:8px 9px 5px 12px}#galeria h2{font-size:23px}
+ #galeria .presets{gap:4px;margin:2px 13px 8px}#galeria .presets button{min-height:28px;flex:1;padding:4px 6px;font-size:11px}
+ #miolo,#miolo[data-peca="capa"]{grid-column:1;grid-row:1/4;height:89vh;height:89dvh}
+ #galeria .ficha{grid-template-columns:1fr auto;align-content:start;padding:5px 10px 8px;gap:8px}
+ #galeria .ficha p{grid-column:1/-1;font-size:15px}
+ #galeria .ficha button{min-width:29px;min-height:32px;padding:0 4px;font-size:12px}
+ #galeria .folhear{gap:3px}
+}
+@media print{
+ .anexo{break-before:page;display:block;margin:0;color:var(--ink)}
+ .anexo .rubric{font-size:8.5pt}
+ .anexo h2{margin:10pt 0 18pt;font:400 31pt/1.06 var(--title)}
+ .anexo figure{margin:0;break-inside:avoid}
+ .anexo figure img{display:block;height:auto;width:auto;max-width:100%;margin:auto}
+ .anexo figcaption,.anexo p{font:400 12.5pt/1.5 var(--story);margin:8pt 0 0;text-wrap:pretty}
+ .anexo figcaption small{display:block;color:var(--muted);font:500 9pt/1.5 var(--sans);margin:8pt 0 15pt}
+ .anexo figcaption b{font:400 18pt/1.25 var(--title);display:block;margin-bottom:4pt}
+ .anexo .guia{border-top:1px solid var(--line);padding:11pt 0 3pt;margin-top:21pt;font:500 9pt/1.25 var(--sans);letter-spacing:.1em;color:var(--accent);text-transform:uppercase}
+ .anexo .smallmap{width:100%;height:auto}
+ .anexo .colecao{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:9mm;row-gap:7mm}
+ .colecao .concha,.colecao .tigelas{grid-column:1/-1}
+ .colecao .concha{display:grid;align-items:center;grid-template-columns:86mm 1fr;gap:9mm}
+ .colecao .tigelas{display:flex;flex-direction:column;align-items:center;text-align:center;padding:7mm 0;border-block:1px solid var(--line)}
+ .colecao .tigelas img{width:146mm}
+ .colecao .pedra img,.colecao .fogo img{height:50mm;width:100%;object-fit:contain}
+ .colecao figcaption{font:400 11.3pt/1.42 var(--story)}
+ .colecao figcaption b{font-size:16.8pt}
+ .colecao .tigelas figcaption{max-width:146mm}
+ .colecao .concha figcaption{margin:0}
+ .anexo .colecao figure{break-inside:avoid}
+ .anexo.semPranchas{display:none}
+}
+
+@media print{
+ .movement#poente,.movement#agua,.movement#grave,.movement#volta{break-before:page;margin-top:0}
+ .movement#grave p,.movement#volta p{line-height:1.423}
+ .movement#grave p+p,.movement#volta p+p{margin-top:8pt}
+ #wing p:nth-of-type(6),#agua p:nth-of-type(7){break-before:page;margin-top:0}
+ .anexo .colecao{row-gap:5mm}
+ .colecao .concha{grid-template-columns:76mm 1fr}
+ .colecao .tigelas{padding:4mm 0}
+ .colecao .tigelas img{width:135mm}
+ .colecao .fogo img,.colecao .pedra img{height:44mm}
+ .colecao figcaption{font:400 11pt/1.34 var(--story)}
+ .colecao figcaption b{margin-bottom:2pt}
+ .anexo .colecao figcaption{margin-top:6pt}
+}
+
 </style>
 <script>
 document.documentElement.classList.add('js');
@@ -236,10 +345,11 @@ let z=Number(localStorage.getItem('caaj.size')); if(z>=80 && z<=145)document.doc
 <a class="skip" href="#two-flutes">Ir direto à narrativa</a>
 <header class="mast">
 <div class="bar">
-<a href="#top" class="brand">China <i>e</i> Japão antigos</a>
+<a href="#top" class="brand">China <i>e</i> Japão<span> antigos</span></a>
 <nav class="actions" aria-label="Opções de leitura">
 <a href="#index" class="tool" id="tocButton" title="Sumário" aria-label="Sumário" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg><span>Sumário</span></a>
-<a href="#plain" class="tool mapButton" aria-label="Abrir o atlas" title="Abrir o atlas" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/></svg><span>Atlas</span></a>
+<a href="#cartografia" aria-controls="atlas" class="tool mapButton" aria-label="Abrir o atlas" title="Abrir o atlas" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15"/></svg><span>Atlas</span></a>
+<a href="#imagens" class="tool apenasCapa" id="verImagens" aria-label="Imagens" aria-controls="galeria" aria-haspopup="dialog" title="Imagens"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="3.5" width="19" height="17" rx="2.2"/><circle cx="8.2" cy="8.9" r="1.65"/><path d="m3 17 4.9-4.4 3.2 2.8 5.1-5.3 5.2 5.4"/></svg><span>Imagens</span></a>
 <button class="tool small normaljs" id="textButton" title="Tamanho da letra" aria-label="Tamanho da letra" aria-haspopup="dialog">Aa</button>
 <button class="tool normaljs" id="theme" aria-pressed="true" aria-label="Tema escuro" title="Usar o tema claro"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path fill="currentColor" d="M12 3.4a8.6 8.6 0 0 0 0 17.2Z"/></svg></button>
 </nav>
@@ -296,7 +406,6 @@ let z=Number(localStorage.getItem('caaj.size')); if(z>=80 && z<=145)document.doc
 <p>Nos últimos tempos da aldeia, muito depois do enterro do homem das flautas, apanhavam-se em Jiahu, junto com as carpas crescidas, muitas carpas miúdas. A carpa tem dentes bem no fundo da garganta. Da terra de Jiahu saíram às centenas esses dentinhos, e é curioso o que eles contam. Ao lado de peixes de trinta e tantos centímetros, havia uma multidão de outros pouco maiores que uma mão. Dizem alguns que, a essa altura, os moradores já sabiam deixar as carpas entrar nos baixios e retê-las ali até a ocasião que mais lhes conviesse.</p>
 <p>Boa terra também para quem sabia onde meter a mão no lodo. O lótus espalha com tanta largueza as folhas à flor d’água que de longe se vê onde procurá-lo. Lá no fundo, o caule branco e grosso vai correndo de lado por dentro do lodo. Seguindo-o com os dedos, a gente o sente engrossar, estreitar-se numa junta e tornar a engrossar. Quem puxa de cima arrisca deixar no lodo um bom pedaço.</p>
 <p>Tinham ainda as castanhas-d’água com seus chifres e, em terra firme, bolotas de carvalho, nozes e uvas bravas. Tinham arroz também. Entre as miudezas que foram se entranhando no chão de uma das casas maiores, acharam-se grãos de arroz de mistura com lascas de pedra, dentes de animais, pedaços de galhada e de casco de tartaruga. Só os cacos de barro que se acumularam nas sucessivas camadas daquele chão pesavam tanto quanto uma criança já bem crescida.</p>
-<figure class="mapinline"><a href="#plain" class="mapButton mini" aria-haspopup="dialog" aria-label="Ampliar o mapa de Jiahu e Peiligang"><svg class="smallmap" role="img" aria-label="A planície se estende a leste de Jiahu. Peiligang fica quase exatamente ao norte." viewBox="97 108 785 500" preserveAspectRatio="xMidYMid slice"><use href="#terrain"/><use href="#inkMini"/></svg><div class="enlarge"><b>O alto Huai</b><span class="caption">Traçado atual dos rios</span><span class="arrow" aria-hidden="true">↗</span></div></a></figure>
 </section>
 <section class="movement" id="house"><div class="num">III</div><h2>Três degraus abaixo</h2>
 <p>Uma das casas pequenas tinha a porta voltada para o nascente. Desciam-se três degraus para entrar. Num deles havia tão pouco espaço para o pé que um adulto, ao subir, faria bem em pô-lo meio de lado. De cada lado da entrada erguia-se um esteio. Lá embaixo, um aposento oval, de quatro ou cinco passos de comprido. Dois homens feitos, deitados de ponta a ponta no sentido da largura, teriam de encolher as pernas.</p>
@@ -403,19 +512,18 @@ let z=Number(localStorage.getItem('caaj.size')); if(z>=80 && z<=145)document.doc
 </section>
 
 </div>
-<aside class="side right" id="plain">
-<div class="rubric">O alto Huai</div>
-<a href="#plain" class="mapButton mini" aria-label="Ampliar o mapa de Jiahu e Peiligang" aria-haspopup="dialog">
-<svg class="smallmap" viewBox="223 130 510 457" role="img" aria-label="Jiahu, entre os montes e a planície, a cerca de 92 km ao sul de Peiligang."><use href="#terrain"/><use href="#inkMini"/></svg>
-<div class="enlarge"><span>Explorar o mapa</span><span class="arrow" aria-hidden="true">↗</span></div>
-</a>
-<p class="location">Jiahu fica no sopé dos montes, do lado do nascente. Peiligang fica cerca de 92 km ao norte.</p>
-<p class="caption">Traçado atual dos rios</p>
-</aside>
 </div>
+<div id="imagens" hidden></div>
+<section class="anexo" id="cartografia" aria-label="Atlas"><div class="rubric">Atlas <span class="rule"></span> Aula I</div><h2>A planície do Huai</h2><figure><svg class="smallmap" role="img" aria-label="A planície se estende a leste de Jiahu. Peiligang fica quase exatamente ao norte." viewBox="97 108 785 500" preserveAspectRatio="xMidYMid slice"><use href="#terrain"/><use href="#inkMini"/></svg><figcaption><small>Relevo e rios atuais · Norte para cima · Posições aproximadas</small>Entre o rio Amarelo e o Huai, os últimos montes dão lugar à planície.</figcaption></figure><div class="guia">Jiahu</div><p>A aldeia ficava no sopé dos montes Funiu, do lado do nascente, entre dois rios e um lago.</p><div class="guia">Peiligang</div><p>Quase em linha reta para o norte, a cerca de 92 km de Jiahu, ficava a aldeia de Peiligang, à beira do rio Shuangji.</p></section>
 </main>
 <footer><a href="../">Biblioteca</a><a href="Aula-01-A-flauta-emendada.pdf">Versão em PDF</a><a href="aula-02/">Aula II →</a><a href="#top">Voltar ao início ↑</a></footer>
 
+<dialog id="galeria" class="unica" aria-labelledby="tituloFoto" aria-describedby="legendaFoto" data-capa="Um grou sobre a várzea">
+<div class="mapbar"><div><div class="rubric">Imagens <span class="rule"></span> Aula I</div><h2 id="tituloFoto" aria-live="polite">Um grou sobre a várzea</h2></div><button class="x" data-close aria-label="Fechar as imagens">×</button></div>
+<div class="presets" id="abasFoto" role="group" aria-label="Escolher uma imagem"></div>
+<div id="miolo" tabindex="0" role="region" aria-label="Imagem ampliável"><img id="prancha" alt=""></div>
+<div class="ficha"><p id="legendaFoto"></p><button id="ampliarFoto" aria-pressed="false">Ampliar</button><div class="folhear"><button aria-label="Imagem anterior" id="antFoto">←</button><span id="posicaoFoto"></span><button aria-label="Próxima imagem" id="proxFoto">→</button></div></div>
+</dialog>
 <dialog id="toc" class="pop" aria-labelledby="toc-title">
 <div class="row"><h2 id="toc-title">A flauta emendada</h2><button class="x" data-close aria-label="Fechar o sumário">×</button></div>
 <nav class="contents" aria-label="Ir para uma parte da aula"><a href="#two-flutes"><span>I</span>As duas flautas</a>
@@ -590,6 +698,99 @@ toneButtons.forEach(b=>b.addEventListener('click',async()=>{
     osc.start(t);osc.stop(t+1.15);
   }catch(_){status.textContent='Este leitor não permite ouvir os sons. Abra o arquivo HTML em um navegador. '+plain}
 }));
+
+// Abas de consulta. Nunca deslocar a narrativa ao percorrer as pranchas.
+(function(){
+  const gal=$('#galeria'),stage=$('#miolo'),sheet=$('#prancha'),launch=$('#verImagens');
+  const works=$$('#imagens figure').map(f=>({
+    src:f.querySelector('img').src,alt:f.querySelector('img').alt,
+    group:f.dataset.cena,item:+f.dataset.linha,title:f.querySelector('b').textContent,
+    caption:f.querySelector('span').textContent,kind:f.dataset.peca
+  }));
+  const cover=$('.dawn');
+  works.push({src:cover.src,alt:cover.alt,title:gal.dataset.capa,caption:cover.alt,kind:'capa'});
+  const choices=$$('#abasFoto button'),zoomButton=$('#ampliarFoto');
+  let index=0,big=false,last=null,start;
+  function nearest(){
+    const pos=window.innerHeight*.39;
+    const inStory=$('article').getBoundingClientRect();
+    if(works.length===1)return 0;
+    if(inStory.top>pos)return 0;
+    if(inStory.bottom<pos)return last===null?0:last;
+    let n=0;
+    for (let j=0;j<works.length-1;j++){
+      const it=works[j],anchor=(j===0||it.group!==works[j-1].group)?$('#'+it.group):$$('#'+it.group+' p')[it.item-1];
+      if(anchor&&anchor.getBoundingClientRect().top<=pos)n=j;
+    }
+    return n;
+  }
+  function arrange(){
+    if(!gal.open||!sheet.naturalWidth)return;
+    const sw=stage.clientWidth,sh=stage.clientHeight,scale=sheet.naturalWidth/sheet.naturalHeight;
+    const fit=Math.min(sw,sh*scale);
+    const unzoomed=Math.min(fit,Math.max(sheet.naturalWidth*1.22,420));
+    const w=big?Math.max(unzoomed*2.1,Math.min(sheet.naturalWidth,sw*4),Math.min(sw*1.22,780)):unzoomed;
+    sheet.style.width=w+'px';sheet.style.height=(w/scale)+'px';
+    stage.scrollLeft=(stage.scrollWidth-sw)/2;stage.scrollTop=(stage.scrollHeight-sh)/2;
+  }
+  function zoomTo(on){
+    big=on;stage.classList.toggle('perto',on);
+    zoomButton.setAttribute('aria-pressed',String(on));
+    zoomButton.textContent=on?'Ver inteira':'Ampliar';
+    arrange();
+  }
+  function show(n){
+    index=(n+works.length)%works.length;last=index;
+    const item=works[index];
+    $('#tituloFoto').textContent=item.title;
+    $('#legendaFoto').textContent=item.caption;
+    $('#posicaoFoto').textContent=works.length===1?'':(index+1)+' / '+works.length;
+    choices.forEach((el,j)=>el.setAttribute('aria-pressed',String(j===index)));
+    stage.dataset.peca=item.kind;sheet.alt=item.alt;
+    sheet.onload=arrange;sheet.src=item.src;
+    zoomTo(false);
+    requestAnimationFrame(arrange);
+  }
+  launch.addEventListener('click',e=>{
+    e.preventDefault();const n=nearest();openSheet(gal);show(n);
+  });
+  choices.forEach((b,i)=>b.onclick=()=>show(i));
+  $('#antFoto').onclick=()=>show(index-1);
+  $('#proxFoto').onclick=()=>show(index+1);
+  zoomButton.onclick=()=>zoomTo(!big);
+  sheet.onclick=()=>zoomTo(!big);
+  if(window.ResizeObserver)new ResizeObserver(arrange).observe(stage);
+  else window.addEventListener('resize',arrange);
+  gal.addEventListener('keydown',e=>{
+    if(e.key==='+'||e.key==='='||e.key==='-'){e.preventDefault();zoomTo(e.key!=='-');return}
+    if(works.length===1||big)return;
+    if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+      e.preventDefault();show(index+(e.key==='ArrowLeft'?-1:1));
+      if(choices.includes(document.activeElement))choices[index].focus({preventScroll:true});
+    }
+  });
+  stage.addEventListener('touchstart',e=>{start=(!big&&works.length>1&&e.touches.length===1)?e.touches[0]:null},{passive:true});
+  stage.addEventListener('touchend',e=>{
+    if(!start)return;
+    const dx=e.changedTouches[0].clientX-start.clientX,dy=e.changedTouches[0].clientY-start.clientY;start=null;
+    if(Math.abs(dx)>50&&Math.abs(dx)>2*Math.abs(dy))show(index+(dx<0?1:-1));
+  },{passive:true});
+  stage.addEventListener('touchcancel',()=>{start=null});
+})();
+
+// Conservar tanto a frase quanto a posição da linha ao fechar qualquer consulta.
+for (const popup of [atlas,$('#galeria')]){
+  let saved=0;
+  const btn=popup===atlas?$('.mapButton'):$('#verImagens');
+  btn.addEventListener('click',()=>{saved=window.scrollY},{capture:true});
+  popup.addEventListener('close',()=>{
+    if(document.querySelector('dialog[open]'))return;
+    btn.focus({preventScroll:true});
+    if(Math.abs(window.scrollY-saved)>.5)window.scrollTo({top:saved,behavior:'instant'});
+  });
+}
+
+
 })();</script>
 <script type="text/plain" id="type-licences">
 Copyright 2022 The Instrument Serif Project Authors (https://github.com/Instrument/instrument-serif)
